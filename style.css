@@ -1,0 +1,23 @@
+/* Action Bar Icon Style */
+.x-video-downloader-action-btn {
+  display: flex;
+  align-items: center;
+}
+
+.x-video-downloader-action-btn svg {
+  width: 20px;
+  height: 20px;
+  fill: currentColor;
+}
+
+.x-video-downloader-action-btn.downloading {
+  color: rgb(0, 186, 124);
+  /* Success green */
+  cursor: default;
+}
+
+.x-video-downloader-action-btn.downloading:hover {
+  background-color: rgba(0, 186, 124, 0.1);
+}
+
+/* Tooltip (Simple browser title used instead for native feel, but keeping class just in case) */
